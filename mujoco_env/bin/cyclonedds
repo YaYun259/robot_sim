@@ -1,6 +1,0 @@
-#!/home/ggggu/robot_sim/mujoco_env/bin/python
-import sys
-from cyclonedds.tools.cli.main import cli
-if __name__ == '__main__':
-    sys.argv[0] = sys.argv[0].removesuffix('.exe')
-    sys.exit(cli())

@@ -21,3 +21,4 @@ unitree_mujoco/.git/
 .env
 .venv/
 venv/
+mujoco_env/
